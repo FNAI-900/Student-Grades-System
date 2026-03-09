@@ -1,2 +1,13 @@
-# Student-Grades-System
-A simple C# console program that allows users to add and update students’ grades. It supports adding unlimited students and displays each student’s name, grade, and result (Passed if the grade is 60 or higher, Failed if it is below 60).
+# Student Grades System
+
+A simple C# console application that allows teachers to:
+
+- Add students and their grades
+- Edit student grades
+- Display all students
+- Show Passed or Failed depending on the grade
+
+## Rules
+
+- Grade < 60 → Failed
+- Grade ≥ 60 → Passed
